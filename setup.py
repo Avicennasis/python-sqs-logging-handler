@@ -40,7 +40,7 @@ setup(
     description="a python log handler that pushes logs into AWS sqs",
     license=read_text_file('LICENSE'),
     keywords="zillow",
-    url="http://github.com/zillow/python-sqs-logging-handler",
+    url="https://github.com/zillow/python-sqs-logging-handler",
     packages=find_packages(),
     long_description=read_text_file('README.md'),
     classifiers=[

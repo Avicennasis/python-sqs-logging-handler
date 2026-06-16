@@ -19,7 +19,7 @@ class SQSHandler(logging.Handler):
         Sends log messages to SQS so downstream processors can consume
         (e.g. push the log messages to Splunk).
         :param queue: SQS queue name.
-        :param aws_key_id: aws key id. Explicit credential parameters is
+        :param aws_key_id: aws key id. Explicit credential parameters are
         not needed when running with EC2 role-based authentication.
         :param secret_key: secret key associated with the key id.
         """
